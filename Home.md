@@ -2,7 +2,7 @@
 
 > [Bitvavo-Darker](https://chrome.google.com/webstore/detail/bitvavo-darker/onmgeopeamjlblpjlkleilnbclfdnkol) "the best bitvavo darktheme chrome extension"
 
-![screenshot of home page](./img/Screenshot_102.png)
+![screenshot of home page](https://github.com/antmaster2001/Bitvavo-Darker/raw/main/img/Screenshot_102.png)
 
 ## Installation
 
